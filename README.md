@@ -1,41 +1,28 @@
-# PixelOS
+# FALTU OS
 
-## Getting Started
+*Naam Faltu, kaam nahi.*
 
-To get started with the PixelOS source code, you'll need to be
-familiar with [Git and Repo](https://source.android.com/setup/build/downloading).
+Android 17 QPR2 ROM based on [PixelOS](https://github.com/PixelOS-AOSP).
 
-To initialize your local repository, run:
-
-```bash
-repo init -u https://github.com/PixelOS-AOSP/android_manifest.git -b seventeen-qpr2 --git-lfs
-```
-
-Then, sync the repository:
+## Sync
 
 ```bash
+repo init -u https://github.com/FaltuOS/android_manifest.git -b faltu-17-qpr2 --git-lfs
 repo sync
 ```
 
-## Building the System
+## Build
 
-Initialize the ROM build environment by sourcing the envsetup.sh script:
+Add the device, vendor and kernel trees for your device, then:
 
 ```bash
 source build/envsetup.sh
+breakfast <device>
+m faltu
 ```
 
-After cloning the device-specific sources, use breakfast to configure the build for your device:
+A device tree that already builds on PixelOS `seventeen-qpr2` should work without renaming anything.
 
-```bash
-breakfast devicecodename
-```
+## Credits
 
-Start the compilation:
-
-```bash
-m pixelos
-```
-
-## Submitting Patches
-Patches are always welcome! Feel free to submit your patches via [PixelOS Gerrit](https://review.pixelos.net/).
+[PixelOS](https://github.com/PixelOS-AOSP), [LineageOS](https://github.com/LineageOS) and the [Android Open Source Project](https://source.android.com).

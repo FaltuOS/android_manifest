@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- FALTU OS: sirf woh repos jinhe humne badla hai. Baaki sab PixelOS se aata hai. -->
+
+  <remove-project name="PixelOS-AOSP/android_vendor_custom" />
+  <project path="vendor/custom" name="FaltuOS/android_vendor_custom" remote="github" revision="refs/heads/faltu-17-qpr2" />
+
+</manifest>
