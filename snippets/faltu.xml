@@ -12,4 +12,6 @@
   <remove-project name="PixelOS-AOSP/android_packages_apps_Settings" />
   <project path="packages/apps/Settings" name="FaltuOS/android_packages_apps_Settings" remote="github" revision="refs/heads/faltu-17-qpr2" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
 
+  <project path="packages/apps/Playground" name="FaltuOS/android_packages_apps_Playground" remote="github" revision="refs/heads/faltu-17-qpr2" />
+
 </manifest>
