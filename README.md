@@ -7,7 +7,7 @@ Android 17 QPR2 ROM based on [PixelOS](https://github.com/PixelOS-AOSP).
 ## Sync
 
 ```bash
-repo init -u https://github.com/FaltuOS/android_manifest.git -b faltu-17-qpr2 --git-lfs
+repo init -u https://github.com/FaltuOS/android_manifest.git -b stable --git-lfs
 repo sync
 ```
 
