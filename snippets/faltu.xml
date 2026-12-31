@@ -6,4 +6,7 @@
   <remove-project name="PixelOS-AOSP/android_vendor_custom" />
   <project path="vendor/custom" name="FaltuOS/android_vendor_custom" remote="github" revision="refs/heads/faltu-17-qpr2" />
 
+  <remove-project name="PixelOS-AOSP/android_bootable_recovery" />
+  <project path="bootable/recovery" name="FaltuOS/android_bootable_recovery" remote="github" revision="refs/heads/faltu-17-qpr2" groups="pdk" />
+
 </manifest>
