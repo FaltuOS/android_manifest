@@ -18,9 +18,33 @@ repo init -u https://github.com/FaltuOS/android_manifest.git -b faltu-17-qpr2-st
 repo sync
 ```
 
-## Build
+## Add your device
 
-Add the device, vendor and kernel trees for your device, then:
+Every device needs its own trees. Write them into `.repo/local_manifests/<device>.xml`, and run `repo sync` again:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="devices" fetch="https://github.com/YOUR_NAME/" />
+  <project path="device/BRAND/DEVICE" name="YOUR_DEVICE_TREE" remote="devices" revision="YOUR_BRANCH" />
+  <project path="vendor/BRAND/DEVICE" name="YOUR_VENDOR_TREE" remote="devices" revision="YOUR_BRANCH" />
+  <!-- The kernel, and the common trees if your device has them -->
+</manifest>
+```
+
+A device tree that already builds on PixelOS `seventeen-qpr2` should work without renaming anything. Its product makefile is called `custom_<device>.mk`, and inherits `vendor/custom/config/common_full_phone.mk`.
+
+## Name the maintainer
+
+About phone can show who maintains the device. Put this into `custom_<device>.mk` of your device tree, above the line that inherits `vendor/custom`:
+
+```make
+FALTU_MAINTAINER := Your Name
+```
+
+Every build can have it, official or not. Without it, About phone has no such line.
+
+## Build
 
 ```bash
 source build/envsetup.sh
@@ -28,9 +52,7 @@ breakfast <device> user
 m faltu
 ```
 
-Without `user`, breakfast makes a userdebug build.
-
-A device tree that already builds on PixelOS `seventeen-qpr2` should work without renaming anything.
+Without `user`, breakfast makes a userdebug build. The ROM is in `out/target/product/<device>/` then.
 
 ## Signing
 
