@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <manifest>
-  <!-- FALTU OS v1.0-rc2: har repo exact commit par lock hai. Haath se mat badlo. -->
+  <!-- FALTU OS v1.0-rc3: har repo exact commit par lock hai. Haath se mat badlo. -->
   <remote name="aosp" fetch="https://android.googlesource.com" review="https://android-review.googlesource.com/" />
   <remote name="github" fetch=".." revision="refs/heads/seventeen-qpr2" review="review.pixelos.net" />
   <remote name="gitlab" fetch="https://gitlab.com/" revision="seventeen-qpr2" />
@@ -1268,9 +1268,9 @@
   <project path="vendor/pixel/launcher" name="PixelOS-AOSP/proprietary_vendor_pixel_launcher" remote="gitlab" upstream="seventeen-qpr2" revision="a26288c54f8e2187941b3279d8eda1fe8cf0a542" />
   <project path="vendor/pixel/sounds" name="PixelOS-AOSP/proprietary_vendor_pixel_sounds" remote="gitlab" upstream="seventeen-qpr2" revision="d1120840b1f0ab3b4ea994bb05d41631718a3b35" />
   <project path="vendor/pixel/themepicker" name="PixelOS-AOSP/proprietary_vendor_pixel_themepicker" remote="gitlab" upstream="seventeen-qpr2" revision="05827ff16b81addb53e5759343b13ad367e96d7e" />
-  <project path="vendor/custom" name="FaltuOS/android_vendor_custom" remote="github" revision="fa2a78ba28ca5898a365fa07222fa75eccfbdf3a" upstream="refs/heads/faltu-17-qpr2" />
+  <project path="vendor/custom" name="FaltuOS/android_vendor_custom" remote="github" revision="2e8fe5334b5abc32e123f5904254273d7ddba6cd" upstream="refs/heads/faltu-17-qpr2" />
   <project path="bootable/recovery" name="FaltuOS/android_bootable_recovery" remote="github" revision="0a37cbea47460bea082be4b00377fb96e5158666" groups="pdk" upstream="refs/heads/faltu-17-qpr2" />
-  <project path="packages/apps/Settings" name="FaltuOS/android_packages_apps_Settings" remote="github" revision="aea41e7857cddd16a4d17322239cf023423a9720" groups="pdk-fs,pdk-cw-tvc,sysui-studio" upstream="refs/heads/faltu-17-qpr2" />
-  <project path="frameworks/base" name="FaltuOS/android_frameworks_base" remote="github" revision="4125f9dfa2d6a7ab3c21c24d9217fdfbdf89e1ef" groups="pdk-cw-fs,pdk-fs,sysui-studio" upstream="refs/heads/faltu-17-qpr2" />
-  <project path="packages/apps/Playground" name="FaltuOS/android_packages_apps_Playground" remote="github" revision="e95c146de19a96429e28e24c5a1277a880ea6071" upstream="refs/heads/faltu-17-qpr2" />
+  <project path="packages/apps/Settings" name="FaltuOS/android_packages_apps_Settings" remote="github" revision="b1b185cf4dfe4721b3470123496866c77d55fa34" groups="pdk-fs,pdk-cw-tvc,sysui-studio" upstream="refs/heads/faltu-17-qpr2" />
+  <project path="frameworks/base" name="FaltuOS/android_frameworks_base" remote="github" revision="5ad1453aa57be78012d23bb27c659e1c4fe12692" groups="pdk-cw-fs,pdk-fs,sysui-studio" upstream="refs/heads/faltu-17-qpr2" />
+  <project path="packages/apps/Playground" name="FaltuOS/android_packages_apps_Playground" remote="github" revision="c61dcca7fab46e1a1610fbceb143d40da6d4ac54" upstream="refs/heads/faltu-17-qpr2" />
 </manifest>
